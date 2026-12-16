@@ -34,6 +34,17 @@ Each code block on a saved page has a **Copy** button, in the live wiki and stat
 
 See [[Links And Navigation]] for page links and [[Attachments]] for uploaded images and files.
 
+## Alerts
+
+Use an alert to make a note, tip or warning stand out. Put the marker on its own line and start each line with `>`.
+
+```markdown
+> [!WARNING]
+> Back up your files before moving them in bulk.
+```
+
+The supported markers are `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` and `[!CAUTION]`.
+
 ## Toolbar
 
 ![Formatting toolbar](/_/attachments/holdmydocs/writing/markdown/toolbar.png)
